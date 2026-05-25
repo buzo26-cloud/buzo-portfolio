@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Asteria Atelier complete branding system</title>
+  <desc id="desc">A designed luxury brand project board showing logo construction, packaging, color palette, editorial cards, and social launch assets.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070504"/>
+      <stop offset=".52" stop-color="#170f09"/>
+      <stop offset="1" stop-color="#030304"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6d5"/>
+      <stop offset=".34" stop-color="#d9b466"/>
+      <stop offset=".66" stop-color="#7d5225"/>
+      <stop offset="1" stop-color="#fff0c2"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="54%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#d9b466" stop-opacity=".35"/>
+      <stop offset=".52" stop-color="#d9b466" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <rect width="1600" height="1100" fill="url(#glow)"/>
+  <g opacity=".13" stroke="#f7f0e6">
+    <path d="M0 150h1600M0 300h1600M0 450h1600M0 600h1600M0 750h1600M0 900h1600"/>
+    <path d="M160 0v1100M320 0v1100M480 0v1100M640 0v1100M800 0v1100M960 0v1100M1120 0v1100M1280 0v1100M1440 0v1100"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="72" y="90" font-size="22" letter-spacing="8" opacity=".7">PROJECT 01 / BRAND IDENTITY</text>
+    <text x="72" y="148" font-size="76" font-weight="900">ASTERIA ATELIER</text>
+  </g>
+  <g transform="translate(90 220)">
+    <rect width="470" height="620" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <circle cx="235" cy="250" r="164" fill="none" stroke="#d9b466" stroke-opacity=".48" stroke-width="2"/>
+    <circle cx="235" cy="250" r="110" fill="none" stroke="#f7f0e6" stroke-opacity=".18"/>
+    <path d="M235 92 356 410h-66l-24-68h-78l-24 68h-60L235 92Zm-29 198h58l-29-86-29 86Z" fill="url(#gold)"/>
+    <text x="54" y="520" font-size="16" letter-spacing="7" fill="#d9b466">PRIMARY MONOGRAM</text>
+    <path d="M54 552h350M54 582h220" stroke="#f7f0e6" stroke-opacity=".34"/>
+  </g>
+  <g transform="translate(610 220)">
+    <rect width="380" height="285" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="52" y="56" width="108" height="170" rx="8" fill="#0a0807" stroke="#d9b466" stroke-opacity=".4"/>
+    <rect x="194" y="56" width="108" height="170" rx="8" fill="#120c08" stroke="#f7f0e6" stroke-opacity=".18"/>
+    <path d="M78 190h56M220 190h56" stroke="#d9b466" stroke-width="2"/>
+    <text x="52" y="254" font-family="Arial, sans-serif" font-size="14" letter-spacing="5" fill="#f7f0e6" opacity=".58">PACKAGING PAIR</text>
+  </g>
+  <g transform="translate(1030 220)">
+    <rect width="470" height="285" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="54" y="56" width="88" height="88" rx="44" fill="#d9b466"/>
+    <rect x="168" y="56" width="88" height="88" rx="44" fill="#f7f0e6"/>
+    <rect x="282" y="56" width="88" height="88" rx="44" fill="#110d0a"/>
+    <path d="M54 202h340M54 230h240" stroke="#f7f0e6" stroke-opacity=".28"/>
+    <text x="54" y="178" font-family="Arial, sans-serif" font-size="14" letter-spacing="5" fill="#d9b466">PALETTE / MATERIALS</text>
+  </g>
+  <g transform="translate(610 555)">
+    <rect width="890" height="285" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="46" y="42" width="230" height="190" rx="10" fill="#080606" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <rect x="318" y="42" width="230" height="190" rx="10" fill="#100b08" stroke="#d9b466" stroke-opacity=".18"/>
+    <rect x="590" y="42" width="230" height="190" rx="10" fill="#080606" stroke="#72efff" stroke-opacity=".16"/>
+    <text x="72" y="122" font-family="Arial, sans-serif" font-size="50" font-weight="900" fill="url(#gold)">A</text>
+    <text x="344" y="116" font-family="Arial, sans-serif" font-size="24" letter-spacing="6" fill="#f7f0e6">DROP 01</text>
+    <text x="616" y="116" font-family="Arial, sans-serif" font-size="24" letter-spacing="6" fill="#d9b466">MOTION</text>
+    <path d="M72 166h142M344 154h124M616 154h128M616 186h80" stroke="#f7f0e6" stroke-opacity=".34"/>
+    <text x="46" y="258" font-family="Arial, sans-serif" font-size="14" letter-spacing="5" fill="#f7f0e6" opacity=".58">SOCIAL LAUNCH CARDS / EDITORIAL SYSTEM / LOGO RESOLVE FRAMES</text>
+  </g>
+  <g transform="translate(90 884)" font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="0" y="0" font-size="20" letter-spacing="7" fill="#d9b466">DELIVERABLES</text>
+    <text x="0" y="52" font-size="22">Logo suite / brand guide / packaging mockups / social launch kit / motion rules</text>
+  </g>
+</svg>

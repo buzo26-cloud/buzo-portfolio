@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Miroh Quest 2D animation project</title>
+  <desc id="desc">A 2D animation project board with character poses, expression sheets, background frames, timing chart, and animation cells.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050407"/>
+      <stop offset=".48" stop-color="#111018"/>
+      <stop offset="1" stop-color="#07120f"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#d8ff80" stop-opacity=".055"/>
+      <stop offset="1" stop-color="#72efff" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <circle cx="300" cy="260" r="220" fill="#d8ff80" opacity=".08"/>
+  <circle cx="1160" cy="760" r="310" fill="#72efff" opacity=".1"/>
+  <g opacity=".13" stroke="#f7f0e6">
+    <path d="M0 180h1600M0 360h1600M0 540h1600M0 720h1600M0 900h1600"/>
+    <path d="M200 0v1100M400 0v1100M600 0v1100M800 0v1100M1000 0v1100M1200 0v1100M1400 0v1100"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="72" y="90" font-size="22" letter-spacing="8" opacity=".7">PROJECT 04 / 2D ANIMATION</text>
+    <text x="72" y="148" font-size="76" font-weight="900">MIROH QUEST</text>
+  </g>
+  <g transform="translate(90 225)">
+    <rect width="440" height="640" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <circle cx="220" cy="210" r="92" fill="#d8ff80" opacity=".9"/>
+    <path d="M166 205c26-80 82-90 116-8 26 62-8 130-62 130s-82-60-54-122Z" fill="#191611" stroke="#f7f0e6" stroke-opacity=".35"/>
+    <circle cx="192" cy="212" r="8" fill="#f7f0e6"/>
+    <circle cx="242" cy="212" r="8" fill="#f7f0e6"/>
+    <path d="M188 258c24 22 50 22 74 0" fill="none" stroke="#d9b466" stroke-width="5" stroke-linecap="round"/>
+    <path d="M120 430c76-54 140-54 218 0M120 490c76-44 140-44 218 0" fill="none" stroke="#72efff" stroke-opacity=".6" stroke-width="4"/>
+    <text x="50" y="580" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#d8ff80">HERO CHARACTER</text>
+  </g>
+  <g transform="translate(585 225)">
+    <rect width="430" height="300" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <g transform="translate(46 52)">
+      <circle cx="48" cy="48" r="38" fill="#d8ff80"/><circle cx="48" cy="46" r="5" fill="#030304"/><path d="M32 66c18 10 34 10 50 0" stroke="#030304" stroke-width="4" fill="none"/>
+      <circle cx="170" cy="48" r="38" fill="#72efff"/><circle cx="158" cy="44" r="5" fill="#030304"/><circle cx="182" cy="44" r="5" fill="#030304"/><path d="M146 70c24-18 48-18 72 0" stroke="#030304" stroke-width="4" fill="none"/>
+      <circle cx="292" cy="48" r="38" fill="#d9b466"/><path d="M272 48h40M284 34l-16-18M300 34l18-18" stroke="#030304" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <text x="46" y="246" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#f7f0e6" opacity=".62">EXPRESSION SHEET</text>
+  </g>
+  <g transform="translate(1060 225)">
+    <rect width="430" height="300" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <path d="M0 210c92-60 176-52 254-18 76 34 130 12 176-30v138H0Z" fill="#07120f"/>
+    <path d="M42 182h70l48-84 58 122h80" fill="none" stroke="#d8ff80" stroke-width="5"/>
+    <circle cx="338" cy="76" r="42" fill="#d9b466"/>
+    <text x="46" y="262" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#f7f0e6" opacity=".62">BACKGROUND FRAME</text>
+  </g>
+  <g transform="translate(585 580)">
+    <rect width="905" height="285" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <path d="M58 210h770" stroke="#f7f0e6" stroke-opacity=".22"/>
+    <path d="M70 210h170M280 210h92M420 210h220M690 210h110" stroke="#d8ff80" stroke-width="14"/>
+    <path d="M70 146h100M210 146h160M420 146h88M560 146h180" stroke="#72efff" stroke-width="9" opacity=".75"/>
+    <g fill="none" stroke="#f7f0e6" stroke-opacity=".42">
+      <rect x="58" y="52" width="90" height="62" rx="6"/>
+      <rect x="178" y="52" width="90" height="62" rx="6"/>
+      <rect x="298" y="52" width="90" height="62" rx="6"/>
+      <rect x="418" y="52" width="90" height="62" rx="6"/>
+      <rect x="538" y="52" width="90" height="62" rx="6"/>
+    </g>
+    <text x="58" y="255" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#f7f0e6" opacity=".62">TIMING CHART / ANIMATION CELLS / LOOP PACKAGE</text>
+  </g>
+</svg>

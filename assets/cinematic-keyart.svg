@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Night Signal cinematic key art</title>
+  <desc id="desc">A dark cinematic visual with a glowing horizon, floating monolith, chrome sphere, and film frame overlays.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060608"/>
+      <stop offset=".45" stop-color="#130908"/>
+      <stop offset=".72" stop-color="#071318"/>
+      <stop offset="1" stop-color="#030304"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="56%" r="36%">
+      <stop offset="0" stop-color="#fff0be" stop-opacity=".86"/>
+      <stop offset=".28" stop-color="#d9b466" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="32%" cy="24%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".22" stop-color="#d9b466"/>
+      <stop offset=".54" stop-color="#6f3828"/>
+      <stop offset="1" stop-color="#070708"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="1000" fill="url(#sky)"/>
+  <rect width="1400" height="1000" fill="url(#sun)"/>
+  <path d="M0 650c190-48 280-20 430-8 180 16 338-70 530-42 170 24 254 88 440 40v360H0Z" fill="#050405"/>
+  <path d="M0 690c214-68 364-20 548-28 250-12 408-84 852 8" fill="none" stroke="#72efff" stroke-opacity=".28" stroke-width="2"/>
+  <g transform="translate(698 448)">
+    <rect x="-78" y="-260" width="156" height="490" rx="5" fill="#090707" stroke="#f7f0e6" stroke-opacity=".18"/>
+    <path d="M-78-260h156L44 230h-88Z" fill="#ffffff" opacity=".045"/>
+    <path d="M-54-208h108M-54-154h108M-54-100h108M-54-46h108M-54 8h108" stroke="#d9b466" stroke-opacity=".32"/>
+  </g>
+  <circle cx="1014" cy="335" r="112" fill="url(#sphere)"/>
+  <circle cx="1014" cy="335" r="132" fill="#72efff" opacity=".12" filter="url(#glow)"/>
+  <g fill="none" stroke="#f7f0e6" stroke-opacity=".18">
+    <rect x="74" y="70" width="1252" height="860"/>
+    <rect x="126" y="122" width="1148" height="756"/>
+  </g>
+  <g opacity=".42">
+    <path d="M140 210h250M1010 210h250M140 790h250M1010 790h250" stroke="#d9b466" stroke-width="3"/>
+    <path d="M180 252h120M1100 252h120M180 748h120M1100 748h120" stroke="#72efff" stroke-width="2"/>
+  </g>
+  <g fill="#f7f0e6" font-family="Arial, sans-serif">
+    <text x="80" y="94" font-size="18" letter-spacing="7" opacity=".65">NIGHT SIGNAL</text>
+    <text x="1018" y="900" font-size="15" letter-spacing="5" opacity=".5">CINEMATIC VISUAL SYSTEM</text>
+  </g>
+</svg>

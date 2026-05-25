@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Night Signal cinematic campaign project</title>
+  <desc id="desc">A cinematic campaign board with key art, poster lockups, title cards, color grade swatches, and film frame compositions.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050507"/>
+      <stop offset=".42" stop-color="#140908"/>
+      <stop offset=".72" stop-color="#071419"/>
+      <stop offset="1" stop-color="#030304"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="48%" r="46%">
+      <stop offset="0" stop-color="#fff0bd" stop-opacity=".66"/>
+      <stop offset=".32" stop-color="#d9b466" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="30%" cy="22%" r="68%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".3" stop-color="#d9b466"/>
+      <stop offset=".62" stop-color="#693624"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset=".5" stop-color="#d9b466" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#72efff" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#sky)"/>
+  <rect width="1600" height="1100" fill="url(#light)"/>
+  <g font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="72" y="90" font-size="22" letter-spacing="8" opacity=".7">PROJECT 06 / CINEMATIC VISUALS</text>
+    <text x="72" y="148" font-size="76" font-weight="900">NIGHT SIGNAL</text>
+  </g>
+  <g transform="translate(80 220)">
+    <rect width="850" height="560" rx="18" fill="#050505" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="42" y="42" width="766" height="476" fill="none" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <path d="M42 390c130-42 236-30 360-12 140 20 260-52 406-20v160H42Z" fill="#030304"/>
+    <path d="M432 120h74v310h-74Z" fill="#090707" stroke="#f7f0e6" stroke-opacity=".18"/>
+    <path d="M436 120h70l-18 310h-34Z" fill="#ffffff" opacity=".05"/>
+    <circle cx="620" cy="190" r="72" fill="url(#sphere)"/>
+    <path d="M90 406c210-58 318 50 500-8 80-26 124-50 216-44" fill="none" stroke="#72efff" stroke-opacity=".38" stroke-width="2"/>
+    <text x="76" y="92" font-family="Arial, sans-serif" font-size="15" letter-spacing="6" fill="#d9b466">MAIN KEY ART</text>
+  </g>
+  <g transform="translate(990 220)">
+    <rect width="220" height="330" rx="12" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="34" y="40" width="152" height="220" fill="#050505"/>
+    <circle cx="110" cy="112" r="42" fill="url(#sphere)"/>
+    <text x="44" y="292" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#f7f0e6">POSTER A</text>
+  </g>
+  <g transform="translate(1260 220)">
+    <rect width="220" height="330" rx="12" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="34" y="40" width="152" height="220" fill="#050505"/>
+    <path d="M110 54v190" stroke="#d9b466" stroke-width="12"/>
+    <circle cx="110" cy="116" r="58" fill="none" stroke="#72efff" stroke-opacity=".42"/>
+    <text x="44" y="292" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#f7f0e6">POSTER B</text>
+  </g>
+  <g transform="translate(990 610)">
+    <rect width="490" height="170" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="36" y="46" width="82" height="82" rx="41" fill="#d9b466"/>
+    <rect x="146" y="46" width="82" height="82" rx="41" fill="#72efff" opacity=".75"/>
+    <rect x="256" y="46" width="82" height="82" rx="41" fill="#180908"/>
+    <rect x="366" y="46" width="82" height="82" rx="41" fill="#f7f0e6"/>
+    <text x="36" y="150" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#d9b466">COLOR GRADE</text>
+  </g>
+  <g transform="translate(80 845)" font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="0" y="0" font-size="20" letter-spacing="7" fill="#d9b466">CAMPAIGN KIT</text>
+    <text x="0" y="52" font-size="22">Hero key art / poster system / title cards / color grade / cinematic frame compositions</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Orbital Bloom 3D animation project</title>
+  <desc id="desc">A 3D product animation board with chrome capsule objects, material swatches, camera path diagrams, and Spline scene notes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040405"/>
+      <stop offset=".5" stop-color="#071115"/>
+      <stop offset="1" stop-color="#100806"/>
+    </linearGradient>
+    <radialGradient id="chrome" cx="30%" cy="24%" r="74%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".22" stop-color="#72efff"/>
+      <stop offset=".48" stop-color="#d9b466"/>
+      <stop offset=".75" stop-color="#2a1710"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#72efff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <circle cx="820" cy="520" r="420" fill="#72efff" opacity=".08"/>
+  <circle cx="420" cy="790" r="320" fill="#d9b466" opacity=".1"/>
+  <g font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="72" y="90" font-size="22" letter-spacing="8" opacity=".7">PROJECT 05 / 3D ANIMATION</text>
+    <text x="72" y="148" font-size="76" font-weight="900">ORBITAL BLOOM</text>
+  </g>
+  <g transform="translate(130 230)">
+    <ellipse cx="520" cy="344" rx="470" ry="142" fill="none" stroke="#72efff" stroke-opacity=".26" stroke-width="3"/>
+    <ellipse cx="520" cy="344" rx="330" ry="96" fill="none" stroke="#d9b466" stroke-opacity=".32" stroke-width="2"/>
+    <circle cx="520" cy="344" r="170" fill="url(#chrome)"/>
+    <ellipse cx="520" cy="344" rx="108" ry="245" fill="none" stroke="#f7f0e6" stroke-opacity=".18"/>
+    <rect x="340" y="238" width="360" height="212" rx="106" fill="none" stroke="#f7f0e6" stroke-opacity=".28" stroke-width="2"/>
+    <circle cx="132" cy="232" r="70" fill="url(#chrome)"/>
+    <circle cx="910" cy="492" r="96" fill="url(#chrome)"/>
+  </g>
+  <g transform="translate(1050 250)">
+    <rect width="420" height="260" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".14"/>
+    <text x="36" y="58" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#d9b466">MATERIAL STUDIES</text>
+    <circle cx="84" cy="142" r="42" fill="url(#chrome)"/>
+    <circle cx="194" cy="142" r="42" fill="#d9b466"/>
+    <circle cx="304" cy="142" r="42" fill="#72efff" opacity=".8"/>
+    <path d="M40 218h300" stroke="#f7f0e6" stroke-opacity=".32"/>
+  </g>
+  <g transform="translate(1050 570)">
+    <rect width="420" height="260" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".14"/>
+    <text x="36" y="58" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#72efff">CAMERA PATH</text>
+    <path d="M56 184C128 70 214 252 300 120s90 20 100 52" fill="none" stroke="#d9b466" stroke-width="5"/>
+    <circle cx="56" cy="184" r="10" fill="#d9b466"/>
+    <circle cx="300" cy="120" r="10" fill="#72efff"/>
+    <path d="M56 216h280" stroke="#f7f0e6" stroke-opacity=".28"/>
+  </g>
+  <g transform="translate(130 865)" font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="0" y="0" font-size="20" letter-spacing="7" fill="#d9b466">OUTPUT</text>
+    <text x="0" y="52" font-size="22">Chrome object hero / 3D product loop / camera path / Spline interaction scene / launch stills</text>
+  </g>
+</svg>

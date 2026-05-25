@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Vanta Console UI dashboard artwork</title>
+  <desc id="desc">A dark glass dashboard interface with cyan data panels, champagne metrics, and layered UI windows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050506"/>
+      <stop offset=".45" stop-color="#061419"/>
+      <stop offset="1" stop-color="#0b0706"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset=".55" stop-color="#72efff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="1000" fill="url(#bg)"/>
+  <circle cx="1050" cy="200" r="220" fill="#72efff" opacity=".16" filter="url(#glow)"/>
+  <circle cx="250" cy="760" r="260" fill="#d9b466" opacity=".12" filter="url(#glow)"/>
+  <g opacity=".14" stroke="#f7f0e6">
+    <path d="M0 128h1400M0 256h1400M0 384h1400M0 512h1400M0 640h1400M0 768h1400M0 896h1400"/>
+    <path d="M140 0v1000M280 0v1000M420 0v1000M560 0v1000M700 0v1000M840 0v1000M980 0v1000M1120 0v1000M1260 0v1000"/>
+  </g>
+  <g transform="translate(100 105)">
+    <rect width="1200" height="790" rx="20" fill="#030405" opacity=".78" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="28" y="28" width="230" height="734" rx="14" fill="url(#card)" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <rect x="286" y="28" width="886" height="142" rx="14" fill="url(#card)" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <rect x="286" y="198" width="530" height="336" rx="14" fill="url(#card)" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <rect x="844" y="198" width="328" height="336" rx="14" fill="url(#card)" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <rect x="286" y="562" width="886" height="200" rx="14" fill="url(#card)" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <g fill="#f7f0e6" font-family="Arial, sans-serif">
+      <text x="58" y="82" font-size="22" letter-spacing="6">VANTA</text>
+      <text x="314" y="86" font-size="16" letter-spacing="4" opacity=".58">OPERATIONS CONSOLE</text>
+    </g>
+    <g stroke-linecap="round">
+      <path d="M60 150h160M60 196h118M60 242h144M60 288h94M60 334h150M60 380h124" stroke="#f7f0e6" stroke-opacity=".34" stroke-width="8"/>
+      <path d="M322 278c88-112 172 112 260 0s172 112 260 0" fill="none" stroke="#72efff" stroke-opacity=".85" stroke-width="5"/>
+      <path d="M322 360c88-70 172 70 260 0s172 70 260 0" fill="none" stroke="#d9b466" stroke-opacity=".72" stroke-width="4"/>
+    </g>
+    <g>
+      <circle cx="1008" cy="366" r="106" fill="none" stroke="#72efff" stroke-opacity=".62" stroke-width="16"/>
+      <circle cx="1008" cy="366" r="70" fill="none" stroke="#d9b466" stroke-opacity=".54" stroke-width="10"/>
+      <text x="956" y="378" font-family="Arial, sans-serif" font-size="34" fill="#f7f0e6">92%</text>
+    </g>
+    <g fill="#72efff" opacity=".7">
+      <rect x="334" y="628" width="58" height="74" rx="4"/>
+      <rect x="424" y="604" width="58" height="98" rx="4"/>
+      <rect x="514" y="646" width="58" height="56" rx="4"/>
+      <rect x="604" y="586" width="58" height="116" rx="4"/>
+      <rect x="694" y="616" width="58" height="86" rx="4"/>
+      <rect x="784" y="564" width="58" height="138" rx="4"/>
+      <rect x="874" y="632" width="58" height="70" rx="4"/>
+      <rect x="964" y="592" width="58" height="110" rx="4"/>
+    </g>
+  </g>
+</svg>

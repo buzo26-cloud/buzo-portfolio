@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Vanta Console UI design system</title>
+  <desc id="desc">A complete UI portfolio board with desktop dashboard, mobile screens, component states, charts, and design tokens.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040506"/>
+      <stop offset=".45" stop-color="#07161b"/>
+      <stop offset="1" stop-color="#080606"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset=".48" stop-color="#72efff" stop-opacity=".055"/>
+      <stop offset="1" stop-color="#d9b466" stop-opacity=".075"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <circle cx="1220" cy="210" r="270" fill="#72efff" opacity=".13"/>
+  <circle cx="280" cy="860" r="300" fill="#d9b466" opacity=".1"/>
+  <g opacity=".12" stroke="#f7f0e6">
+    <path d="M0 140h1600M0 280h1600M0 420h1600M0 560h1600M0 700h1600M0 840h1600M0 980h1600"/>
+    <path d="M145 0v1100M290 0v1100M435 0v1100M580 0v1100M725 0v1100M870 0v1100M1015 0v1100M1160 0v1100M1305 0v1100M1450 0v1100"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#f7f0e6">
+    <text x="72" y="90" font-size="22" letter-spacing="8" opacity=".7">PROJECT 02 / UI DESIGN SYSTEM</text>
+    <text x="72" y="148" font-size="76" font-weight="900">VANTA CONSOLE</text>
+  </g>
+  <g transform="translate(86 215)">
+    <rect width="980" height="620" rx="22" fill="#020304" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="28" y="28" width="190" height="564" rx="14" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".11"/>
+    <rect x="248" y="28" width="704" height="120" rx="14" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".11"/>
+    <rect x="248" y="176" width="432" height="250" rx="14" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".11"/>
+    <rect x="708" y="176" width="244" height="250" rx="14" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".11"/>
+    <rect x="248" y="454" width="704" height="138" rx="14" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".11"/>
+    <g stroke-linecap="round">
+      <path d="M60 100h112M60 154h86M60 208h132M60 262h98M60 316h118" stroke="#f7f0e6" stroke-opacity=".32" stroke-width="8"/>
+      <path d="M294 286c70-96 138 96 208 0s138 96 208 0" fill="none" stroke="#72efff" stroke-width="5"/>
+      <path d="M294 342c70-50 138 50 208 0s138 50 208 0" fill="none" stroke="#d9b466" stroke-width="4" opacity=".82"/>
+    </g>
+    <g fill="#72efff" opacity=".68">
+      <rect x="294" y="505" width="42" height="54" rx="4"/>
+      <rect x="366" y="486" width="42" height="73" rx="4"/>
+      <rect x="438" y="516" width="42" height="43" rx="4"/>
+      <rect x="510" y="468" width="42" height="91" rx="4"/>
+      <rect x="582" y="498" width="42" height="61" rx="4"/>
+      <rect x="654" y="476" width="42" height="83" rx="4"/>
+      <rect x="726" y="522" width="42" height="37" rx="4"/>
+      <rect x="798" y="492" width="42" height="67" rx="4"/>
+    </g>
+    <circle cx="830" cy="300" r="72" fill="none" stroke="#72efff" stroke-width="14" opacity=".7"/>
+    <circle cx="830" cy="300" r="42" fill="none" stroke="#d9b466" stroke-width="8" opacity=".7"/>
+  </g>
+  <g transform="translate(1120 240)">
+    <rect width="180" height="360" rx="28" fill="#020304" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="18" y="48" width="144" height="72" rx="12" fill="url(#panel)"/>
+    <rect x="18" y="138" width="144" height="128" rx="12" fill="url(#panel)"/>
+    <rect x="18" y="286" width="66" height="36" rx="10" fill="#72efff" opacity=".55"/>
+    <rect x="96" y="286" width="66" height="36" rx="10" fill="#d9b466" opacity=".6"/>
+  </g>
+  <g transform="translate(1330 285)">
+    <rect width="180" height="360" rx="28" fill="#020304" stroke="#f7f0e6" stroke-opacity=".16"/>
+    <rect x="18" y="48" width="144" height="118" rx="12" fill="url(#panel)"/>
+    <rect x="18" y="188" width="144" height="44" rx="10" fill="#72efff" opacity=".22"/>
+    <rect x="18" y="250" width="144" height="44" rx="10" fill="#d9b466" opacity=".24"/>
+  </g>
+  <g transform="translate(1120 680)" font-family="Arial, sans-serif">
+    <rect width="390" height="155" rx="18" fill="url(#panel)" stroke="#f7f0e6" stroke-opacity=".12"/>
+    <text x="32" y="52" font-size="15" letter-spacing="5" fill="#d9b466">COMPONENT STATES</text>
+    <rect x="32" y="82" width="90" height="34" rx="17" fill="#72efff" opacity=".5"/>
+    <rect x="142" y="82" width="90" height="34" rx="17" fill="#d9b466" opacity=".65"/>
+    <rect x="252" y="82" width="90" height="34" rx="17" fill="#ffffff" opacity=".14"/>
+  </g>
+  <text x="86" y="930" font-family="Arial, sans-serif" font-size="22" fill="#f7f0e6">Desktop dashboard / mobile cards / charts / component states / interaction-ready UI panels</text>
+</svg>
