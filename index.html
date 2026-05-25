@@ -1,0 +1,492 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BUZO Motion House | Premium Graphic Design Portfolio</title>
+    <meta
+      name="description"
+      content="A cinematic portfolio website for a graphic designer specializing in branding, UI design, motion graphics, 2D animation, 3D animation, and cinematic visuals."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__frame">
+        <span>BUZO</span>
+        <div></div>
+      </div>
+    </div>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="scrollbar" aria-hidden="true"><span></span></div>
+
+    <header class="nav">
+      <a class="nav__brand magnet" href="#top" aria-label="BUZO Motion House home">
+        <span>BUZO</span>
+        <small>BUZO Motion House</small>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="magnet" href="#work">Work</a>
+        <a class="magnet" href="#reel">Reel</a>
+        <a class="magnet" href="#lab">3D Lab</a>
+        <a class="magnet" href="#contact">Contact</a>
+      </nav>
+      <a class="nav__cta magnet" href="#contact">Book</a>
+    </header>
+
+    <main id="top">
+      <section class="hero scene">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero__marquee" aria-hidden="true">
+          <span>Cinematic identity / Motion-led brands / Interface worlds / </span>
+          <span>Cinematic identity / Motion-led brands / Interface worlds / </span>
+        </div>
+
+        <div class="hero__copy reveal">
+          <p class="kicker">Independent graphic designer / art director</p>
+          <h1>Brands that move like cinema.</h1>
+          <p>
+            Branding, UI systems, motion graphics, 2D animation, 3D animation,
+            and campaign visuals designed as one immersive world.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--gold magnet" href="#work">View portfolio</a>
+            <a class="button button--glass magnet" href="#reel">Play reel</a>
+          </div>
+        </div>
+
+        <div class="hero__showcase reveal" data-depth="-0.06">
+          <div class="showreel">
+            <div class="showreel__screen">
+              <img src="assets/cinematic-keyart.svg" alt="Cinematic campaign visual preview" />
+              <div class="scanline" aria-hidden="true"></div>
+            </div>
+            <div class="showreel__rail" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="orbital" aria-hidden="true">
+            <div class="orbital__ring"></div>
+            <div class="orbital__core">A</div>
+          </div>
+
+          <aside class="floating-card floating-card--top glass" data-depth="-0.14">
+            <small>Showreel</small>
+            <strong>01:18</strong>
+            <div class="equalizer" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </aside>
+
+          <aside class="floating-card floating-card--bottom glass" data-depth="0.12">
+            <small>Current focus</small>
+            <strong>Brand films + UI motion</strong>
+          </aside>
+        </div>
+
+        <div class="hero__meta reveal">
+          <span>Identity systems</span>
+          <span>Interactive launches</span>
+          <span>Cinematic visual design</span>
+        </div>
+      </section>
+
+      <section class="intro-copy reveal">
+        <p>
+          Premium design direction for founders, studios, artists, and products
+          that need a visual language with memory, atmosphere, and movement.
+        </p>
+      </section>
+
+      <section class="work" id="work">
+        <div class="section-title reveal">
+          <p class="kicker">Selected work</p>
+          <h2>Four worlds, built like campaign films.</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card work-card--wide reveal tilt">
+            <a href="projects/asteria-atelier.html" class="work-card__visual magnet" aria-label="Open Asteria Atelier project">
+              <img src="assets/brand-world.svg" alt="Asteria Atelier brand identity poster" />
+            </a>
+            <div class="work-card__caption">
+              <span>Branding / Motion identity</span>
+              <h3>Asteria Atelier</h3>
+            </div>
+          </article>
+
+          <article class="work-card reveal tilt">
+            <a href="projects/vanta-console.html" class="work-card__visual magnet" aria-label="Open Vanta Console project">
+              <img src="assets/ui-console.svg" alt="Vanta Console UI dashboard visual" />
+            </a>
+            <div class="work-card__caption">
+              <span>UI design / Product system</span>
+              <h3>Vanta Console</h3>
+            </div>
+          </article>
+
+          <article class="work-card reveal tilt">
+            <a href="projects/pulse-protocol.html" class="work-card__visual magnet" aria-label="Open Pulse Protocol project">
+              <img src="assets/motion-frames.svg" alt="Pulse Protocol motion graphics frames" />
+            </a>
+            <div class="work-card__caption">
+              <span>2D animation / Launch film</span>
+              <h3>Pulse Protocol</h3>
+            </div>
+          </article>
+
+          <article class="work-card work-card--wide reveal tilt">
+            <a href="projects/night-signal.html" class="work-card__visual magnet" aria-label="Open Night Signal project">
+              <img src="assets/cinematic-keyart.svg" alt="Night Signal cinematic key art" />
+            </a>
+            <div class="work-card__caption">
+              <span>3D animation / Cinematic visuals</span>
+              <h3>Night Signal</h3>
+            </div>
+          </article>
+
+          <article class="work-card reveal tilt">
+            <a href="projects/miroh-quest.html" class="work-card__visual magnet" aria-label="Open Miroh Quest 2D animation project">
+              <img src="assets/project-miroh-2d.svg" alt="Miroh Quest 2D animation production board" />
+            </a>
+            <div class="work-card__caption">
+              <span>2D animation / Character loop</span>
+              <h3>Miroh Quest</h3>
+            </div>
+          </article>
+
+          <article class="work-card work-card--wide reveal tilt">
+            <a href="projects/orbital-bloom.html" class="work-card__visual magnet" aria-label="Open Orbital Bloom 3D animation project">
+              <img src="assets/project-orbital-3d.svg" alt="Orbital Bloom 3D product film board" />
+            </a>
+            <div class="work-card__caption">
+              <span>3D animation / Product launch</span>
+              <h3>Orbital Bloom</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-library" aria-label="Complete designed projects">
+        <div class="section-title reveal">
+          <p class="kicker">Built projects</p>
+          <h2>Actual portfolio pieces with designed boards, mockups, and deliverables.</h2>
+        </div>
+
+        <article class="project-build reveal" id="project-asteria">
+          <div class="project-build__art">
+            <img src="assets/project-asteria-system.svg" alt="Asteria Atelier complete branding system board" />
+          </div>
+          <div class="project-build__details">
+            <span class="project-index">Project 01</span>
+            <h3>Asteria Atelier</h3>
+            <p>
+              Luxury fashion identity built around a champagne monogram, packaging
+              system, editorial layouts, social launch cards, and animated logo resolves.
+            </p>
+            <div class="project-tags">
+              <span>Logo suite</span><span>Packaging</span><span>Brand guide</span><span>Motion identity</span>
+            </div>
+            <a class="text-link magnet" href="projects/asteria-atelier.html">Open full project</a>
+          </div>
+        </article>
+
+        <article class="project-build project-build--reverse reveal" id="project-vanta">
+          <div class="project-build__art">
+            <img src="assets/project-vanta-interface.svg" alt="Vanta Console full UI design system board" />
+          </div>
+          <div class="project-build__details">
+            <span class="project-index">Project 02</span>
+            <h3>Vanta Console</h3>
+            <p>
+              A cinematic command-center product UI with dashboard screens,
+              component states, mobile cards, data visualization, and motion-ready panels.
+            </p>
+            <div class="project-tags">
+              <span>Dashboard UI</span><span>Design system</span><span>Mobile states</span><span>Microinteractions</span>
+            </div>
+            <a class="text-link magnet" href="projects/vanta-console.html">Open full project</a>
+          </div>
+        </article>
+
+        <article class="project-build reveal" id="project-pulse">
+          <div class="project-build__art">
+            <img src="assets/project-pulse-motion.svg" alt="Pulse Protocol motion graphics board" />
+          </div>
+          <div class="project-build__details">
+            <span class="project-index">Project 03</span>
+            <h3>Pulse Protocol</h3>
+            <p>
+              Motion graphics launch kit with animated type frames, 2D accents,
+              frame-by-frame loops, reel thumbnails, and stage screen compositions.
+            </p>
+            <div class="project-tags">
+              <span>Kinetic type</span><span>2D loops</span><span>Storyboard</span><span>Launch reel</span>
+            </div>
+            <a class="text-link magnet" href="projects/pulse-protocol.html">Open full project</a>
+          </div>
+        </article>
+
+        <article class="project-build project-build--reverse reveal" id="project-miroh">
+          <div class="project-build__art">
+            <img src="assets/project-miroh-2d.svg" alt="Miroh Quest 2D animation board" />
+          </div>
+          <div class="project-build__details">
+            <span class="project-index">Project 04</span>
+            <h3>Miroh Quest</h3>
+            <p>
+              2D animated short package with character poses, expression sheets,
+              environment frames, timing charts, and looping social cutdowns.
+            </p>
+            <div class="project-tags">
+              <span>Character sheet</span><span>Scene frames</span><span>Timing chart</span><span>Loop package</span>
+            </div>
+            <a class="text-link magnet" href="projects/miroh-quest.html">Open full project</a>
+          </div>
+        </article>
+
+        <article class="project-build reveal" id="project-orbital">
+          <div class="project-build__art">
+            <img src="assets/project-orbital-3d.svg" alt="Orbital Bloom 3D animation board" />
+          </div>
+          <div class="project-build__details">
+            <span class="project-index">Project 05</span>
+            <h3>Orbital Bloom</h3>
+            <p>
+              3D product launch world with chrome capsules, glass UI slabs,
+              camera paths, material studies, and Spline-ready interaction notes.
+            </p>
+            <div class="project-tags">
+              <span>3D object</span><span>Materials</span><span>Camera path</span><span>Spline scene</span>
+            </div>
+            <a class="text-link magnet" href="projects/orbital-bloom.html">Open full project</a>
+          </div>
+        </article>
+
+        <article class="project-build project-build--reverse reveal" id="project-night">
+          <div class="project-build__art">
+            <img src="assets/project-night-cinema.svg" alt="Night Signal cinematic campaign board" />
+          </div>
+          <div class="project-build__details">
+            <span class="project-index">Project 06</span>
+            <h3>Night Signal</h3>
+            <p>
+              Cinematic campaign visuals with key art, frame compositions, color
+              grading references, poster system, and title-card language.
+            </p>
+            <div class="project-tags">
+              <span>Key art</span><span>Poster system</span><span>Color grade</span><span>Title cards</span>
+            </div>
+            <a class="text-link magnet" href="projects/night-signal.html">Open full project</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="case" id="case-asteria">
+        <div class="case__visual reveal">
+          <img src="assets/brand-world.svg" alt="Luxury brand case study visual" />
+        </div>
+        <div class="case__content reveal">
+          <p class="kicker">Case study 01</p>
+          <h2>Asteria Atelier</h2>
+          <p>
+            A champagne-black identity system with monogram motion, packaging
+            graphics, editorial web art direction, and social launch loops.
+          </p>
+          <dl>
+            <div><dt>Role</dt><dd>Branding, art direction, motion</dd></div>
+            <div><dt>Output</dt><dd>Logo system, launch film, visual toolkit</dd></div>
+            <div><dt>Mood</dt><dd>Luxury, reflective, nocturnal</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="case case--reverse" id="case-vanta">
+        <div class="case__visual reveal">
+          <img src="assets/ui-console.svg" alt="Dark UI dashboard case study visual" />
+        </div>
+        <div class="case__content reveal">
+          <p class="kicker">Case study 02</p>
+          <h2>Vanta Console</h2>
+          <p>
+            A dense operational UI with glass panels, motion states, modular
+            dashboard logic, and a visual system tuned for focus.
+          </p>
+          <dl>
+            <div><dt>Role</dt><dd>UI design, design system, interaction</dd></div>
+            <div><dt>Output</dt><dd>Dashboard, components, prototype motion</dd></div>
+            <div><dt>Mood</dt><dd>Command center, precise, electric</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="case" id="case-pulse">
+        <div class="case__visual reveal">
+          <img src="assets/motion-frames.svg" alt="Motion graphics case study frames" />
+        </div>
+        <div class="case__content reveal">
+          <p class="kicker">Case study 03</p>
+          <h2>Pulse Protocol</h2>
+          <p>
+            A kinetic launch package with animated typography, 2D frame accents,
+            looping campaign cuts, and motion rules for social, web, and stage.
+          </p>
+          <dl>
+            <div><dt>Role</dt><dd>Motion design, 2D animation, titles</dd></div>
+            <div><dt>Output</dt><dd>Reel package, loop kit, launch graphics</dd></div>
+            <div><dt>Mood</dt><dd>Fast, graphic, electric, cinematic</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="reel scene" id="reel">
+        <div class="section-title reveal">
+          <p class="kicker">Director reel</p>
+          <h2>Motion pieces, title frames, UI transitions, 3D experiments.</h2>
+        </div>
+
+        <div class="reel__stage reveal">
+          <canvas id="reelCanvas" aria-hidden="true"></canvas>
+          <div class="reel__hud">
+            <button class="play magnet" type="button" aria-label="Play reel preview" aria-pressed="false">
+              <span></span>
+            </button>
+            <div>
+              <small data-reel-status>Ready to play</small>
+              <strong>Brand film / Motion graphics / 2D + 3D</strong>
+            </div>
+          </div>
+          <div class="reel__timeline" aria-hidden="true"><span></span></div>
+        </div>
+      </section>
+
+      <section class="lab" id="lab">
+        <div class="lab__text reveal">
+          <p class="kicker">Interactive 3D Lab</p>
+          <h2>Floating brand objects for Spline-grade experiences.</h2>
+          <p>
+            The scene responds to your pointer and is ready to be swapped with a
+            Spline embed: chrome monograms, glass UI planes, kinetic type, and
+            cinematic camera drift.
+          </p>
+        </div>
+        <div class="lab__stage reveal" aria-label="Interactive floating 3D stage">
+          <div class="three-scene">
+            <div class="glass-plane plane-a"></div>
+            <div class="glass-plane plane-b"></div>
+            <div class="cube3d">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="halo"></div>
+            <div class="type-slice">MOTION</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services">
+        <div class="section-title reveal">
+          <p class="kicker">Services</p>
+          <h2>Everything needed for a premium visual launch.</h2>
+        </div>
+
+        <div class="service-wall">
+          <article class="service reveal">
+            <span>01</span>
+            <h3>Branding</h3>
+            <p>Identity systems, marks, typography, palettes, and launch assets.</p>
+          </article>
+          <article class="service reveal">
+            <span>02</span>
+            <h3>UI Design</h3>
+            <p>Premium web and product interfaces with component-level polish.</p>
+          </article>
+          <article class="service reveal">
+            <span>03</span>
+            <h3>Motion Graphics</h3>
+            <p>Logo resolves, kinetic type, campaign loops, and title sequences.</p>
+          </article>
+          <article class="service reveal">
+            <span>04</span>
+            <h3>2D Animation</h3>
+            <p>Frame accents, character loops, transitions, and animated stories.</p>
+          </article>
+          <article class="service reveal">
+            <span>05</span>
+            <h3>3D Animation</h3>
+            <p>Product scenes, floating objects, Spline assets, and camera moves.</p>
+          </article>
+          <article class="service reveal">
+            <span>06</span>
+            <h3>Cinematic Visuals</h3>
+            <p>Key art, color worlds, hero visuals, and campaign direction.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="quote reveal">
+          <p>
+            "The work landed like a film trailer and still behaved like a
+            practical brand system. It gave the launch an atmosphere."
+          </p>
+          <span>Creative Director, Solace Labs</span>
+        </div>
+        <div class="quote quote--dim reveal">
+          <p>
+            "The UI finally felt premium, focused, and alive. The motion language
+            made the product memorable without becoming heavy."
+          </p>
+          <span>Founder, Vanta Console</span>
+        </div>
+      </section>
+
+      <section class="contact scene" id="contact">
+        <div class="contact__visual reveal" aria-hidden="true">
+          <div class="contact-orb"></div>
+          <img src="assets/motion-frames.svg" alt="" />
+        </div>
+        <div class="contact__panel glass reveal">
+          <p class="kicker">Start a project</p>
+          <h2>Let's build a visual world people remember.</h2>
+          <form>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@studio.com" />
+            </label>
+            <label>
+              <span>Project</span>
+              <select name="project">
+                <option>Branding + identity</option>
+                <option>UI design</option>
+                <option>Motion graphics</option>
+                <option>2D / 3D animation</option>
+                <option>Cinematic campaign visuals</option>
+              </select>
+            </label>
+            <label>
+              <span>Brief</span>
+              <textarea name="brief" rows="4" placeholder="Tell me what you want to launch."></textarea>
+            </label>
+            <button class="button button--gold magnet" type="submit">Send brief</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>BUZO Motion House</span>
+      <a href="#work">Projects</a>
+      <span>Brand / UI / Motion / 3D / Cinema</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
